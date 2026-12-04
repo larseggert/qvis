@@ -13,6 +13,6 @@ permissions:
 jobs:
   dependency-review:
     if: github.event_name == 'pull_request'
-    uses: mozilla/actions/.github/workflows/dependency-review.yml@32d84c77ea1bb513afbd253f94f67ae138b7d8be # v2.0.10
+    uses: mozilla/actions/.github/workflows/dependency-review.yml@80429d96b44ae13c8cfe2a2dbec978ffc31c3720 # v3.3.0
     permissions:
       contents: read
